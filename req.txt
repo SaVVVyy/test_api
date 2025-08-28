@@ -1,0 +1,10 @@
+fastapi[all]
+sqlalchemy
+asyncpg
+alembic
+psycopg2-binary
+python-jose[cryptography]  # для JWT
+passlib[bcrypt]  # для хеширования паролей
+python-multipart  # для загрузки файлов
+email-validator  # для валидации email
+pydantic-settings  # для управления конфигами

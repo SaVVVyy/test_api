@@ -1,0 +1,13 @@
+# Database
+DATABASE_URL=postgresql+asyncpg://kirill:123@localhost:5432/post_db
+
+# JWT
+SECRET_KEY=your_super_duper_very_long_and_secure_secret_key_change_this_in_production
+ALGORITHM=HS256
+
+# Redis
+REDIS_URL=redis://localhost:6379
+
+# Application
+PROJECT_NAME=API
+DEBUG=True
